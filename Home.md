@@ -1,3 +1,3 @@
 Welcome to the CCPACS wiki!
 
-[What does CCPACS stand for?]
+What does CCPACS stand for?
