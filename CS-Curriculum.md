@@ -1,5 +1,5 @@
-[[Computer Science Principles]]
+# [[Computer Science Principles]]
 
-[[CIS 6 (DE)]]
+# [[CIS 6 (DE)]]
 
-[[Robotics (DE)]]
+# [[Robotics (DE)]]
