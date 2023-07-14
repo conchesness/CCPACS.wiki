@@ -1,4 +1,4 @@
-## [[Code.org CSP 23-24|https://studio.code.org/courses/csp-2023]]
+## [[Code.org CSP (23-24)|https://studio.code.org/courses/csp-2023]]
 
 Comments:
 
