@@ -1,4 +1,4 @@
-# Welcome to the CCPACS wiki!
+### Welcome to the CCPACS wiki!
 
 [[CS Curriculum]]
 
