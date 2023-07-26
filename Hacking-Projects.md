@@ -4,7 +4,7 @@ _Note: This is a public webpage viewable by anyone on the Internet._
 
 ## JavaScript
 
-* [**CCPA Alumni Map**](https://domlet.github.io/ccpa-alumni-map) is an interactive map: explore which colleges and universities have CCPA graduates decided to attend.
+* [**CCPA Alumni Map**](https://domlet.github.io/ccpa-alumni-map) is an interactive map: explore which schools CCPA graduates have decided to attend.
 * [**Student Name Game (Photo Matcher)**](https://github.com/domlet/name-game-photo-matching) is a game that shows you a photo and two names. Click the correct name!
 * [**Daily Dashboard (Visual Countdown)**](https://domlet.github.io/dashboard_for_high_school_class)
 is classroom dashboard that shows a visual countdown for the school year.
