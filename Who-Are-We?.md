@@ -1,3 +1,4 @@
 _Add yourself alphabetically?_
 
-[[Steve Wright]]
+* [[Steve Wright]]
+* [Dom Brassey](https://linkedin.com/in/dombrassey)
